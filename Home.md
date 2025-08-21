@@ -5,7 +5,7 @@ Bienvenido a la wiki del proyecto. Aquí se encuentra toda la documentación rel
 ##  Índice
 
 ### Documentación del Proyecto
-- [[Sprint 0 - Planificación]]
+- [[Sprint 0 ‐ Planificación]]
 - [[Requisitos (IEEE 830)]]
 - [[Diagrama de Clases]]
 - [[Modelo Entidad-Relación]]
